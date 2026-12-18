@@ -24,14 +24,14 @@ export function CertificationsSection() {
               viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.55, delay: idx * 0.07 }}
               className={`glass-panel glass-panel-hover group flex flex-col justify-between rounded-3xl p-6 ${
-                idx === 0 ? 'sm:col-span-2 lg:col-span-1 border-violet-400/25' : ''
+                idx === 0 ? 'sm:col-span-2 lg:col-span-1 border-emerald-400/25' : ''
               }`}
             >
               <div>
                 <div className="mb-5 flex items-center justify-between">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-violet-400/25 bg-gradient-to-br from-violet-500/20 to-pink-500/15 text-violet-200 transition-transform duration-300 group-hover:scale-110">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-400/25 bg-gradient-to-br from-emerald-500/20 to-green-500/15 text-emerald-200 transition-transform duration-300 group-hover:scale-110">
                     {idx === 0 ? (
-                      <Award className="h-5 w-5 text-pink-200" />
+                      <Award className="h-5 w-5 text-green-200" />
                     ) : (
                       <BadgeCheck className="h-5 w-5" />
                     )}
@@ -41,7 +41,7 @@ export function CertificationsSection() {
                   </span>
                 </div>
 
-                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-violet-300/90">
+                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-emerald-300/90">
                   {cert.domain}
                 </p>
                 <h3 className="mt-2 text-lg font-semibold leading-snug text-white">

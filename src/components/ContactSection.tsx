@@ -167,22 +167,22 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
             <div className="space-y-4">
               {/* Direct Email Card */}
               <div className="glass-panel rounded-2xl p-5">
-                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-violet-300">
+                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-emerald-300">
                   Direct Email
                 </p>
                 <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
                   <a
                     href={`mailto:${PORTFOLIO_PROFILE.email}`}
-                    className="inline-flex items-center gap-2.5 text-sm font-medium text-white transition hover:text-violet-200 break-all"
+                    className="inline-flex items-center gap-2.5 text-sm font-medium text-white transition hover:text-emerald-200 break-all"
                   >
-                    <Mail className="h-4 w-4 shrink-0 text-pink-300" />
+                    <Mail className="h-4 w-4 shrink-0 text-green-300" />
                     <span>{PORTFOLIO_PROFILE.email}</span>
                   </a>
 
                   <button
                     type="button"
                     onClick={handleCopyEmail}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs text-slate-300 transition hover:border-violet-400/40 hover:text-white"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white"
                   >
                     {copiedEmail ? (
                       <>
@@ -208,7 +208,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                     rel="noopener noreferrer"
                     className="glass-panel glass-panel-hover flex items-center gap-3 rounded-2xl p-4 text-sm font-medium text-white"
                   >
-                    <Github className="h-4 w-4 text-violet-300" />
+                    <Github className="h-4 w-4 text-emerald-300" />
                     <span>GitHub</span>
                   </a>
                 ) : (
@@ -220,7 +220,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                         PORTFOLIO_PROFILE.socials.github.placeholderNote
                       )
                     }
-                    className="glass-panel flex items-center justify-between rounded-2xl border-dashed p-4 text-left text-sm text-slate-400 transition hover:border-violet-400/40 hover:text-violet-200"
+                    className="glass-panel flex items-center justify-between rounded-2xl border-dashed p-4 text-left text-sm text-slate-400 transition hover:border-emerald-400/40 hover:text-emerald-200"
                   >
                     <span className="flex items-center gap-2.5">
                       <Github className="h-4 w-4" />
@@ -237,7 +237,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                     rel="noopener noreferrer"
                     className="glass-panel glass-panel-hover flex items-center gap-3 rounded-2xl p-4 text-sm font-medium text-white"
                   >
-                    <Linkedin className="h-4 w-4 text-violet-300" />
+                    <Linkedin className="h-4 w-4 text-emerald-300" />
                     <span>LinkedIn</span>
                   </a>
                 ) : (
@@ -249,7 +249,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                         PORTFOLIO_PROFILE.socials.linkedin.placeholderNote
                       )
                     }
-                    className="glass-panel flex items-center justify-between rounded-2xl border-dashed p-4 text-left text-sm text-slate-400 transition hover:border-violet-400/40 hover:text-violet-200"
+                    className="glass-panel flex items-center justify-between rounded-2xl border-dashed p-4 text-left text-sm text-slate-400 transition hover:border-emerald-400/40 hover:text-emerald-200"
                   >
                     <span className="flex items-center gap-2.5">
                       <Linkedin className="h-4 w-4" />
@@ -289,7 +289,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                       if (errors.name) setErrors({ ...errors, name: undefined });
                     }}
                     placeholder="Alex Rivera"
-                    className="w-full rounded-2xl border border-white/10 bg-[#05060D]/70 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-violet-400/60 focus:ring-2 focus:ring-violet-500/20"
+                    className="w-full rounded-2xl border border-white/10 bg-[#07110B]/70 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-emerald-400/60 focus:ring-2 focus:ring-emerald-500/20"
                   />
                   {errors.name && (
                     <p className="mt-1.5 text-xs text-rose-400">{errors.name}</p>
@@ -313,7 +313,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                       if (errors.email) setErrors({ ...errors, email: undefined });
                     }}
                     placeholder="you@example.com"
-                    className="w-full rounded-2xl border border-white/10 bg-[#05060D]/70 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-violet-400/60 focus:ring-2 focus:ring-violet-500/20"
+                    className="w-full rounded-2xl border border-white/10 bg-[#07110B]/70 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-emerald-400/60 focus:ring-2 focus:ring-emerald-500/20"
                   />
                   {errors.email && (
                     <p className="mt-1.5 text-xs text-rose-400">{errors.email}</p>
@@ -338,7 +338,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                     if (errors.subject) setErrors({ ...errors, subject: undefined });
                   }}
                   placeholder="Collaboration / Internship / Project Inquiry"
-                  className="w-full rounded-2xl border border-white/10 bg-[#05060D]/70 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-violet-400/60 focus:ring-2 focus:ring-violet-500/20"
+                  className="w-full rounded-2xl border border-white/10 bg-[#07110B]/70 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-emerald-400/60 focus:ring-2 focus:ring-emerald-500/20"
                 />
                 {errors.subject && (
                   <p className="mt-1.5 text-xs text-rose-400">{errors.subject}</p>
@@ -362,7 +362,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                     if (errors.message) setErrors({ ...errors, message: undefined });
                   }}
                   placeholder="Tell me about your project, idea, or opportunity..."
-                  className="w-full resize-none rounded-2xl border border-white/10 bg-[#05060D]/70 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-violet-400/60 focus:ring-2 focus:ring-violet-500/20"
+                  className="w-full resize-none rounded-2xl border border-white/10 bg-[#07110B]/70 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-emerald-400/60 focus:ring-2 focus:ring-emerald-500/20"
                 />
                 {errors.message && (
                   <p className="mt-1.5 text-xs text-rose-400">{errors.message}</p>
@@ -379,7 +379,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                 <MagneticButton
                   type="submit"
                   disabled={status.type === 'submitting'}
-                  className="inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-violet-600 via-violet-500 to-fuchsia-500 px-7 py-3 text-sm font-semibold text-white shadow-[0_0_28px_-4px_rgba(139,92,246,0.65)] transition hover:shadow-[0_0_38px_0px_rgba(236,72,153,0.5)] disabled:opacity-60"
+                  className="inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-emerald-600 via-emerald-500 to-lime-500 px-7 py-3 text-sm font-semibold text-white shadow-[0_0_28px_-4px_rgba(139,92,246,0.65)] transition hover:shadow-[0_0_38px_0px_rgba(236,72,153,0.5)] disabled:opacity-60"
                 >
                   <Send className="h-4 w-4" />
                   <span>
@@ -397,7 +397,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
               )}
 
               {status.type === 'mailto_opened' && (
-                <div className="space-y-3 rounded-2xl border border-violet-400/30 bg-violet-500/10 p-4 text-xs text-violet-100">
+                <div className="space-y-3 rounded-2xl border border-emerald-400/30 bg-emerald-500/10 p-4 text-xs text-emerald-100">
                   <p className="leading-relaxed">
                     Your email draft has been prepared for{' '}
                     <span className="font-mono text-white">
@@ -409,7 +409,7 @@ export function ContactSection({ onSocialPlaceholder }: ContactSectionProps) {
                   <div className="flex flex-wrap gap-2">
                     <a
                       href={status.mailtoHref}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-violet-300/40 bg-violet-500/20 px-3.5 py-1.5 font-medium text-white transition hover:bg-violet-500/30"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-emerald-300/40 bg-emerald-500/20 px-3.5 py-1.5 font-medium text-white transition hover:bg-emerald-500/30"
                     >
                       <Mail className="h-3.5 w-3.5" />
                       <span>Open Email Client</span>

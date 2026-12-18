@@ -42,7 +42,7 @@ export function Navbar() {
         aria-label="Primary navigation"
         className={`mx-auto flex max-w-6xl items-center justify-between rounded-full px-4 py-2.5 transition-all duration-500 sm:px-6 ${
           scrolled
-            ? 'glass-panel border-white/10 bg-[#070914]/80 shadow-[0_12px_40px_-10px_rgba(0,0,0,0.85)]'
+            ? 'glass-panel border-white/10 bg-[#0A1410]/80 shadow-[0_12px_40px_-10px_rgba(0,0,0,0.85)]'
             : 'border border-transparent bg-transparent'
         }`}
       >
@@ -53,9 +53,9 @@ export function Navbar() {
             e.preventDefault();
             handleNavClick('home');
           }}
-          className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70 rounded-full pr-2"
+          className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400/70 rounded-full pr-2"
         >
-          <span className="relative flex h-9 w-9 items-center justify-center rounded-full border border-violet-400/35 bg-gradient-to-br from-violet-500/20 via-indigo-500/10 to-pink-500/20 font-serif text-base italic text-violet-100 transition-transform duration-300 group-hover:scale-105">
+          <span className="relative flex h-9 w-9 items-center justify-center rounded-full border border-emerald-400/35 bg-gradient-to-br from-emerald-500/20 via-teal-500/10 to-green-500/20 font-serif text-base italic text-emerald-100 transition-transform duration-300 group-hover:scale-105">
             JM
           </span>
           <span className="text-sm font-medium tracking-wide text-white/95 sm:text-base">
@@ -75,7 +75,7 @@ export function Navbar() {
                   e.preventDefault();
                   handleNavClick(item.id);
                 }}
-                className={`relative rounded-full px-3.5 py-1.5 text-sm transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70 ${
+                className={`relative rounded-full px-3.5 py-1.5 text-sm transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400/70 ${
                   isActive ? 'text-white' : 'text-slate-400 hover:text-slate-100'
                 }`}
               >
@@ -83,7 +83,7 @@ export function Navbar() {
                   <motion.span
                     layoutId="nav-active-pill"
                     transition={{ type: 'spring', stiffness: 360, damping: 30 }}
-                    className="absolute inset-0 -z-10 rounded-full border border-violet-400/30 bg-violet-500/15 shadow-[0_0_20px_-4px_rgba(139,92,246,0.45)]"
+                    className="absolute inset-0 -z-10 rounded-full border border-emerald-400/30 bg-emerald-500/15 shadow-[0_0_20px_-4px_rgba(139,92,246,0.45)]"
                   />
                 )}
                 {item.label}
@@ -100,7 +100,7 @@ export function Navbar() {
               e.preventDefault();
               handleNavClick('contact');
             }}
-            className="hidden rounded-full border border-violet-400/35 bg-violet-500/15 px-4 py-1.5 text-xs font-medium tracking-wide text-violet-100 transition-all duration-300 hover:border-violet-300/60 hover:bg-violet-500/25 hover:shadow-[0_0_24px_-4px_rgba(139,92,246,0.5)] sm:inline-flex"
+            className="hidden rounded-full border border-emerald-400/35 bg-emerald-500/15 px-4 py-1.5 text-xs font-medium tracking-wide text-emerald-100 transition-all duration-300 hover:border-emerald-300/60 hover:bg-emerald-500/25 hover:shadow-[0_0_24px_-4px_rgba(139,92,246,0.5)] sm:inline-flex"
           >
             Let&apos;s Talk
           </a>
@@ -110,7 +110,7 @@ export function Navbar() {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-200 transition hover:border-violet-400/40 md:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-200 transition hover:border-emerald-400/40 md:hidden"
           >
             {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -140,13 +140,13 @@ export function Navbar() {
                     }}
                     className={`flex items-center justify-between rounded-2xl px-4 py-3 text-sm font-medium transition ${
                       isActive
-                        ? 'border border-violet-400/25 bg-violet-500/15 text-white'
+                        ? 'border border-emerald-400/25 bg-emerald-500/15 text-white'
                         : 'text-slate-300 hover:bg-white/5 hover:text-white'
                     }`}
                   >
                     <span>{item.label}</span>
                     {isActive && (
-                      <span className="h-1.5 w-1.5 rounded-full bg-violet-400 shadow-[0_0_8px_#a78bfa]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#a78bfa]" />
                     )}
                   </a>
                 );

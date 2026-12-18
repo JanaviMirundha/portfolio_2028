@@ -33,7 +33,7 @@ export function AmbientBackground() {
       {/* Subtle architectural grid */}
       <div className="absolute inset-0 bg-grid-subtle opacity-60 [mask-image:radial-gradient(ellipse_75%_60%_at_50%_15%,#000_40%,transparent_100%)]" />
 
-      {/* Top electric violet aurora glow */}
+      {/* Top electric emerald aurora glow */}
       <motion.div
         animate={
           prefersReducedMotion
@@ -44,7 +44,7 @@ export function AmbientBackground() {
               }
         }
         transition={{ duration: 14, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute -top-48 left-1/4 h-[560px] w-[680px] -translate-x-1/2 rounded-full bg-violet-600/25 blur-[140px]"
+        className="absolute -top-48 left-1/4 h-[560px] w-[680px] -translate-x-1/2 rounded-full bg-emerald-600/25 blur-[140px]"
       />
 
       {/* Right subtle rose-lavender glow */}
@@ -58,11 +58,11 @@ export function AmbientBackground() {
               }
         }
         transition={{ duration: 18, repeat: Infinity, ease: 'easeInOut', delay: 2 }}
-        className="absolute top-[18%] -right-40 h-[520px] w-[520px] rounded-full bg-fuchsia-500/15 blur-[150px]"
+        className="absolute top-[18%] -right-40 h-[520px] w-[520px] rounded-full bg-lime-500/15 blur-[150px]"
       />
 
-      {/* Deep indigo lower glow */}
-      <div className="absolute bottom-[-180px] left-1/3 h-[500px] w-[720px] rounded-full bg-indigo-700/15 blur-[160px]" />
+      {/* Deep teal lower glow */}
+      <div className="absolute bottom-[-180px] left-1/3 h-[500px] w-[720px] rounded-full bg-teal-700/15 blur-[160px]" />
 
       {/* Subtle desktop cursor aura (never interferes with interaction) */}
       {cursorPos && !prefersReducedMotion && (
@@ -72,7 +72,7 @@ export function AmbientBackground() {
             left: cursorPos.x,
             top: cursorPos.y,
             background:
-              'radial-gradient(circle, rgba(139, 92, 246, 0.14) 0%, rgba(236, 72, 153, 0.05) 38%, transparent 70%)',
+              'radial-gradient(circle, rgba(16, 185, 129, 0.14) 0%, rgba(34, 197, 94, 0.05) 38%, transparent 70%)',
           }}
         />
       )}

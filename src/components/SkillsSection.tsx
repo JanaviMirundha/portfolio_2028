@@ -46,7 +46,7 @@ export function SkillsSection() {
               onClick={() => setActiveCategory('all')}
               className={`rounded-full px-4 py-2 text-xs font-medium transition-all ${
                 activeCategory === 'all'
-                  ? 'border border-violet-400/40 bg-violet-500/20 text-white shadow-[0_0_20px_-6px_rgba(139,92,246,0.6)]'
+                  ? 'border border-emerald-400/40 bg-emerald-500/20 text-white shadow-[0_0_20px_-6px_rgba(139,92,246,0.6)]'
                   : 'border border-white/10 bg-white/[0.03] text-slate-400 hover:border-white/20 hover:text-white'
               }`}
             >
@@ -61,7 +61,7 @@ export function SkillsSection() {
                 onClick={() => setActiveCategory(category.id)}
                 className={`rounded-full px-4 py-2 text-xs font-medium transition-all ${
                   activeCategory === category.id
-                    ? 'border border-violet-400/40 bg-violet-500/20 text-white shadow-[0_0_20px_-6px_rgba(139,92,246,0.6)]'
+                    ? 'border border-emerald-400/40 bg-emerald-500/20 text-white shadow-[0_0_20px_-6px_rgba(139,92,246,0.6)]'
                     : 'border border-white/10 bg-white/[0.03] text-slate-400 hover:border-white/20 hover:text-white'
                 }`}
               >
@@ -90,7 +90,7 @@ export function SkillsSection() {
                 >
                   <div>
                     <div className="mb-4 flex items-center gap-3">
-                      <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-violet-400/25 bg-violet-500/10 text-violet-300">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-400/25 bg-emerald-500/10 text-emerald-300">
                         <Icon className="h-5 w-5" />
                       </span>
                       <div>
@@ -105,7 +105,7 @@ export function SkillsSection() {
                       {category.skills.map((skill) => (
                         <span
                           key={skill}
-                          className="inline-flex items-center rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-violet-400/45 hover:bg-violet-500/15 hover:text-white"
+                          className="inline-flex items-center rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-emerald-400/45 hover:bg-emerald-500/15 hover:text-white"
                         >
                           {skill}
                         </span>

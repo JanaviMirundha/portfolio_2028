@@ -32,7 +32,7 @@ export function AboutSection() {
                   Artificial Intelligence and Machine Learning
                 </span>{' '}
                 at{' '}
-                <span className="bg-gradient-to-r from-violet-300 to-pink-200 bg-clip-text font-medium text-transparent">
+                <span className="bg-gradient-to-r from-emerald-300 to-green-200 bg-clip-text font-medium text-transparent">
                   {PORTFOLIO_PROFILE.college}
                 </span>
                 .
@@ -54,7 +54,7 @@ export function AboutSection() {
             >
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-violet-300">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-emerald-300">
                     Academic Foundation
                   </p>
                   <p className="mt-1.5 text-base font-semibold text-white">
@@ -64,7 +64,7 @@ export function AboutSection() {
                     {PORTFOLIO_PROFILE.college}
                   </p>
                 </div>
-                <span className="shrink-0 rounded-full border border-violet-400/30 bg-violet-500/15 px-3 py-1 font-mono text-xs text-violet-200">
+                <span className="shrink-0 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-3 py-1 font-mono text-xs text-emerald-200">
                   8.0 CGPA
                 </span>
               </div>
@@ -90,7 +90,7 @@ export function AboutSection() {
                   className={`glass-panel glass-panel-hover group rounded-3xl p-6 ${offsetClass}`}
                 >
                   <div className="mb-5 flex items-center justify-between">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-violet-400/25 bg-gradient-to-br from-violet-500/20 to-pink-500/10 text-violet-200 transition-transform duration-300 group-hover:scale-105">
+                    <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-emerald-400/25 bg-gradient-to-br from-emerald-500/20 to-green-500/10 text-emerald-200 transition-transform duration-300 group-hover:scale-105">
                       <Icon className="h-5 w-5" />
                     </span>
                     <span className="font-mono text-xs text-slate-500">

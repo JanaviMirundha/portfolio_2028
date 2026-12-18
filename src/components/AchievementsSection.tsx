@@ -25,7 +25,7 @@ export function AchievementsSection({ onProfilePlaceholder }: AchievementsSectio
             <div className="relative space-y-4 pl-6 sm:pl-8">
               <div
                 aria-hidden="true"
-                className="absolute top-3 bottom-3 left-2 w-px bg-gradient-to-b from-pink-400 via-violet-500/50 to-transparent"
+                className="absolute top-3 bottom-3 left-2 w-px bg-gradient-to-b from-green-400 via-emerald-500/50 to-transparent"
               />
 
               {ACHIEVEMENTS_DATA.map((item, idx) => (
@@ -39,17 +39,17 @@ export function AchievementsSection({ onProfilePlaceholder }: AchievementsSectio
                 >
                   <span
                     aria-hidden="true"
-                    className="absolute top-7 -left-[22px] h-3 w-3 rounded-full border border-pink-300 bg-[#05060D] shadow-[0_0_12px_rgba(236,72,153,0.85)] sm:-left-[30px]"
+                    className="absolute top-7 -left-[22px] h-3 w-3 rounded-full border border-green-300 bg-[#07110B] shadow-[0_0_12px_rgba(236,72,153,0.85)] sm:-left-[30px]"
                   />
 
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-400/25 bg-violet-500/15 px-3 py-1 font-mono text-[11px] text-violet-200">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/25 bg-emerald-500/15 px-3 py-1 font-mono text-[11px] text-emerald-200">
                       {item.tier === 'national' ? (
-                        <Trophy className="h-3 w-3 text-pink-300" />
+                        <Trophy className="h-3 w-3 text-green-300" />
                       ) : item.tier === 'finalist' ? (
-                        <Sparkles className="h-3 w-3 text-violet-300" />
+                        <Sparkles className="h-3 w-3 text-emerald-300" />
                       ) : (
-                        <Medal className="h-3 w-3 text-fuchsia-300" />
+                        <Medal className="h-3 w-3 text-lime-300" />
                       )}
                       <span>{item.badge}</span>
                     </span>
@@ -73,14 +73,14 @@ export function AchievementsSection({ onProfilePlaceholder }: AchievementsSectio
             <div className="glass-panel rounded-[2rem] p-6 sm:p-7">
               <div className="mb-6 flex items-center justify-between border-b border-white/10 pb-4">
                 <div>
-                  <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-violet-300">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-emerald-300">
                     Coding Profiles
                   </p>
                   <h3 className="mt-1 font-serif text-2xl text-white">
                     Algorithmic Practice
                   </h3>
                 </div>
-                <Terminal className="h-5 w-5 text-pink-300" />
+                <Terminal className="h-5 w-5 text-green-300" />
               </div>
 
               <div className="space-y-4">
@@ -91,18 +91,18 @@ export function AchievementsSection({ onProfilePlaceholder }: AchievementsSectio
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.3 }}
                     transition={{ duration: 0.5, delay: idx * 0.08 }}
-                    className="rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-violet-400/35"
+                    className="rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-emerald-400/35"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-center gap-3">
-                        <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-violet-400/20 bg-violet-500/10 text-violet-200">
+                        <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-emerald-400/20 bg-emerald-500/10 text-emerald-200">
                           <Code2 className="h-4 w-4" />
                         </span>
                         <div>
                           <h4 className="text-sm font-semibold text-white">
                             {profile.platform}
                           </h4>
-                          <p className="font-mono text-xs text-violet-300">
+                          <p className="font-mono text-xs text-emerald-300">
                             {profile.metric}
                           </p>
                         </div>
@@ -113,7 +113,7 @@ export function AchievementsSection({ onProfilePlaceholder }: AchievementsSectio
                           href={profile.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 rounded-full border border-white/15 px-3 py-1 text-[11px] text-slate-200 transition hover:border-violet-400/50 hover:text-white"
+                          className="inline-flex items-center gap-1 rounded-full border border-white/15 px-3 py-1 text-[11px] text-slate-200 transition hover:border-emerald-400/50 hover:text-white"
                         >
                           <span>Profile</span>
                           <ExternalLink className="h-3 w-3" />
@@ -122,7 +122,7 @@ export function AchievementsSection({ onProfilePlaceholder }: AchievementsSectio
                         <button
                           type="button"
                           onClick={() => onProfilePlaceholder(profile.platform)}
-                          className="rounded-full border border-dashed border-white/15 px-2.5 py-1 font-mono text-[10px] text-slate-400 transition hover:border-violet-400/40 hover:text-violet-200"
+                          className="rounded-full border border-dashed border-white/15 px-2.5 py-1 font-mono text-[10px] text-slate-400 transition hover:border-emerald-400/40 hover:text-emerald-200"
                         >
                           URL Pending
                         </button>

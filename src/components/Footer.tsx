@@ -24,7 +24,7 @@ export function Footer() {
                   href={PORTFOLIO_PROFILE.socials.github.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-violet-300 transition hover:text-white"
+                  className="text-xs text-emerald-300 transition hover:text-white"
                 >
                   GitHub
                 </a>
@@ -34,7 +34,7 @@ export function Footer() {
                   href={PORTFOLIO_PROFILE.socials.linkedin.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-violet-300 transition hover:text-white"
+                  className="text-xs text-emerald-300 transition hover:text-white"
                 >
                   LinkedIn
                 </a>
@@ -49,7 +49,7 @@ export function Footer() {
                   href={PORTFOLIO_PROFILE.socials.github.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-violet-300 transition hover:text-white"
+                  className="text-xs text-emerald-300 transition hover:text-white"
                 >
                   GitHub
                 </a>
@@ -59,7 +59,7 @@ export function Footer() {
                   href={PORTFOLIO_PROFILE.socials.linkedin.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-violet-300 transition hover:text-white"
+                  className="text-xs text-emerald-300 transition hover:text-white"
                 >
                   LinkedIn
                 </a>
@@ -73,7 +73,7 @@ export function Footer() {
             <a
               key={item.id}
               href={`#${item.id}`}
-              className="text-xs text-slate-400 transition hover:text-violet-300"
+              className="text-xs text-slate-400 transition hover:text-emerald-300"
             >
               {item.label}
             </a>
@@ -84,7 +84,7 @@ export function Footer() {
           type="button"
           onClick={scrollToTop}
           aria-label="Scroll back to top"
-          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-xs text-slate-300 transition hover:border-violet-400/40 hover:text-white"
+          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white"
         >
           <span>Top</span>
           <ArrowUp className="h-3.5 w-3.5" />

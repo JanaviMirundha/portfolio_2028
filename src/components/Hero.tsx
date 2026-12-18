@@ -55,7 +55,7 @@ function NeuralParticleCanvas() {
 
     const init = () => {
       particles.length = 0;
-      const palette = ['139, 92, 246', '196, 181, 253', '236, 72, 153'];
+      const palette = ['16, 185, 129', '196, 181, 253', '34, 197, 94'];
       for (let i = 0; i < COUNT; i++) {
         particles.push({
           x: Math.random() * width,
@@ -94,7 +94,7 @@ function NeuralParticleCanvas() {
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(q.x, q.y);
-            ctx.strokeStyle = `rgba(167, 139, 250, ${(1 - dist / 115) * 0.12})`;
+            ctx.strokeStyle = `rgba(110, 231, 183, ${(1 - dist / 115) * 0.12})`;
             ctx.lineWidth = 0.7;
             ctx.stroke();
           }
@@ -160,9 +160,9 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-violet-400/25 bg-violet-500/10 px-4 py-1.5 text-xs font-medium tracking-wider text-violet-200 backdrop-blur-md"
+            className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-emerald-400/25 bg-emerald-500/10 px-4 py-1.5 text-xs font-medium tracking-wider text-emerald-200 backdrop-blur-md"
           >
-            <Sparkles className="h-3.5 w-3.5 text-pink-300" />
+            <Sparkles className="h-3.5 w-3.5 text-green-300" />
             <span>AIML UNDERGRADUATE &amp; FULL-STACK DEVELOPER</span>
           </motion.div>
 
@@ -191,7 +191,7 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
                     }}
                     className={`inline-block ${
                       isAccent
-                        ? 'bg-gradient-to-r from-violet-300 via-fuchsia-200 to-pink-300 bg-clip-text italic text-transparent'
+                        ? 'bg-gradient-to-r from-emerald-300 via-lime-200 to-green-300 bg-clip-text italic text-transparent'
                         : ''
                     }`}
                   >
@@ -220,7 +220,7 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
           >
             <MagneticButton
               onClick={() => scrollTo('projects')}
-              className="group relative inline-flex items-center gap-2.5 overflow-hidden rounded-full bg-gradient-to-r from-violet-600 via-violet-500 to-fuchsia-500 px-7 py-3.5 text-sm font-semibold text-white shadow-[0_0_32px_-4px_rgba(139,92,246,0.65)] transition-all duration-300 hover:shadow-[0_0_44px_0px_rgba(236,72,153,0.55)]"
+              className="group relative inline-flex items-center gap-2.5 overflow-hidden rounded-full bg-gradient-to-r from-emerald-600 via-emerald-500 to-lime-500 px-7 py-3.5 text-sm font-semibold text-white shadow-[0_0_32px_-4px_rgba(139,92,246,0.65)] transition-all duration-300 hover:shadow-[0_0_44px_0px_rgba(236,72,153,0.55)]"
             >
               <span>Explore My Work</span>
               <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
@@ -228,15 +228,15 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
 
             <MagneticButton
               onClick={() => scrollTo('contact')}
-              className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-medium text-white backdrop-blur-md transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/15"
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-medium text-white backdrop-blur-md transition-all duration-300 hover:border-emerald-400/50 hover:bg-emerald-500/15"
             >
-              <Mail className="h-4 w-4 text-violet-300" />
+              <Mail className="h-4 w-4 text-emerald-300" />
               <span>Let&apos;s Connect</span>
             </MagneticButton>
 
             <MagneticButton
               onClick={onOpenResume}
-              className="inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-transparent px-5 py-3.5 text-sm font-medium text-violet-200 transition-all duration-300 hover:border-pink-400/45 hover:bg-pink-500/10 hover:text-white"
+              className="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-transparent px-5 py-3.5 text-sm font-medium text-emerald-200 transition-all duration-300 hover:border-green-400/45 hover:bg-green-500/10 hover:text-white"
             >
               <Download className="h-4 w-4" />
               <span>Download Resume</span>
@@ -259,7 +259,7 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
                 href={PORTFOLIO_PROFILE.socials.github.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-slate-300 transition hover:border-violet-400/40 hover:text-white"
+                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white"
               >
                 <Github className="h-3.5 w-3.5" />
                 <span>GitHub</span>
@@ -270,7 +270,7 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
                 onClick={() =>
                   onSocialPlaceholder('GitHub', PORTFOLIO_PROFILE.socials.github.placeholderNote)
                 }
-                className="inline-flex items-center gap-2 rounded-full border border-dashed border-white/15 bg-white/[0.02] px-3.5 py-1.5 text-xs text-slate-400 transition hover:border-violet-400/40 hover:text-violet-200"
+                className="inline-flex items-center gap-2 rounded-full border border-dashed border-white/15 bg-white/[0.02] px-3.5 py-1.5 text-xs text-slate-400 transition hover:border-emerald-400/40 hover:text-emerald-200"
                 title={PORTFOLIO_PROFILE.socials.github.placeholderNote}
               >
                 <Github className="h-3.5 w-3.5" />
@@ -286,7 +286,7 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
                 href={PORTFOLIO_PROFILE.socials.linkedin.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-slate-300 transition hover:border-violet-400/40 hover:text-white"
+                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white"
               >
                 <Linkedin className="h-3.5 w-3.5" />
                 <span>LinkedIn</span>
@@ -300,7 +300,7 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
                     PORTFOLIO_PROFILE.socials.linkedin.placeholderNote
                   )
                 }
-                className="inline-flex items-center gap-2 rounded-full border border-dashed border-white/15 bg-white/[0.02] px-3.5 py-1.5 text-xs text-slate-400 transition hover:border-violet-400/40 hover:text-violet-200"
+                className="inline-flex items-center gap-2 rounded-full border border-dashed border-white/15 bg-white/[0.02] px-3.5 py-1.5 text-xs text-slate-400 transition hover:border-emerald-400/40 hover:text-emerald-200"
                 title={PORTFOLIO_PROFILE.socials.linkedin.placeholderNote}
               >
                 <Linkedin className="h-3.5 w-3.5" />
@@ -313,9 +313,9 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
 
             <a
               href={`mailto:${PORTFOLIO_PROFILE.email}`}
-              className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-slate-300 transition hover:border-pink-400/40 hover:text-white"
+              className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-slate-300 transition hover:border-green-400/40 hover:text-white"
             >
-              <Mail className="h-3.5 w-3.5 text-pink-300" />
+              <Mail className="h-3.5 w-3.5 text-green-300" />
               <span className="truncate max-w-[210px] sm:max-w-none">
                 {PORTFOLIO_PROFILE.email}
               </span>
@@ -333,23 +333,23 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
           {/* Ambient glow halo behind centerpiece */}
           <div
             aria-hidden="true"
-            className="absolute -inset-6 rounded-full bg-gradient-to-tr from-violet-600/30 via-fuchsia-500/20 to-indigo-500/25 blur-3xl"
+            className="absolute -inset-6 rounded-full bg-gradient-to-tr from-emerald-600/30 via-lime-500/20 to-teal-500/25 blur-3xl"
           />
 
           <div className="glass-panel relative aspect-square overflow-hidden rounded-[2rem] p-3">
             {/* Inner holographic border frame */}
-            <div className="relative h-full w-full overflow-hidden rounded-[1.5rem] border border-white/10 bg-[#05060D]">
+            <div className="relative h-full w-full overflow-hidden rounded-[1.5rem] border border-white/10 bg-[#07110B]">
               <img
-                src="/images/hero-ai-core.jpg"
-                alt="Abstract translucent obsidian neural core illuminated by electric violet and rose-pink light"
-                className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
+                src="/images/janavi-profile.jpeg"
+                alt="Portrait of Janavi Mirundha S A"
+                className="h-full w-full object-cover object-[center_34%] transition-transform duration-700 hover:scale-[1.03]"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#05060D]/80 via-transparent to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07110B]/80 via-transparent to-transparent" />
 
               {/* Bottom caption bar */}
-              <div className="absolute inset-x-4 bottom-4 flex items-center justify-between rounded-2xl border border-white/10 bg-[#070914]/75 px-4 py-2.5 backdrop-blur-md">
+              <div className="absolute inset-x-4 bottom-4 flex items-center justify-between rounded-2xl border border-white/10 bg-[#0A1410]/75 px-4 py-2.5 backdrop-blur-md">
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-violet-300">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-emerald-300">
                     Focus Intersection
                   </p>
                   <p className="text-xs font-medium text-white">
@@ -357,8 +357,8 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
                   </p>
                 </div>
                 <span className="flex h-2.5 w-2.5 items-center justify-center">
-                  <span className="absolute inline-flex h-2.5 w-2.5 animate-ping rounded-full bg-violet-400 opacity-60" />
-                  <span className="relative inline-flex h-2 w-2 rounded-full bg-violet-300" />
+                  <span className="absolute inline-flex h-2.5 w-2.5 animate-ping rounded-full bg-emerald-400 opacity-60" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-300" />
                 </span>
               </div>
             </div>
@@ -381,9 +381,9 @@ export function Hero({ onOpenResume, onSocialPlaceholder }: HeroProps) {
                 ease: 'easeInOut',
                 delay: tag.delay,
               }}
-              className={`glass-panel absolute ${tag.pos} hidden rounded-full px-3.5 py-1.5 font-mono text-[11px] font-medium tracking-wide text-violet-100 shadow-lg sm:block`}
+              className={`glass-panel absolute ${tag.pos} hidden rounded-full px-3.5 py-1.5 font-mono text-[11px] font-medium tracking-wide text-emerald-100 shadow-lg sm:block`}
             >
-              <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-gradient-to-r from-violet-400 to-pink-400" />
+              <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-gradient-to-r from-emerald-400 to-green-400" />
               {tag.label}
             </motion.div>
           ))}

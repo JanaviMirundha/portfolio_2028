@@ -25,7 +25,7 @@ export function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="relative min-h-screen bg-[#05060D] text-[#EAEAF2]">
+      <div className="relative min-h-screen bg-[#07110B] text-[#EAEAF2]">
         <AmbientBackground />
         <Navbar />
 
@@ -76,10 +76,10 @@ export function App() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
               role="status"
-              className="glass-panel fixed right-4 bottom-4 z-50 max-w-sm rounded-2xl border-violet-400/35 bg-[#090B16]/95 p-4 shadow-2xl sm:right-6 sm:bottom-6"
+              className="glass-panel fixed right-4 bottom-4 z-50 max-w-sm rounded-2xl border-emerald-400/35 bg-[#0B1710]/95 p-4 shadow-2xl sm:right-6 sm:bottom-6"
             >
               <div className="flex items-start gap-3">
-                <Info className="mt-0.5 h-4 w-4 shrink-0 text-violet-300" />
+                <Info className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
                 <div className="flex-1">
                   <p className="text-xs font-semibold text-white">{notice.title}</p>
                   <p className="mt-1 text-xs leading-relaxed text-slate-300">

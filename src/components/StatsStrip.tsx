@@ -78,7 +78,7 @@ export function StatsStrip() {
                   className="group relative flex flex-col justify-between rounded-2xl p-6 transition-colors duration-300 hover:bg-white/[0.03]"
                 >
                   <div className="mb-4 flex items-center justify-between">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-violet-400/25 bg-violet-500/10 text-violet-300 transition-transform duration-300 group-hover:scale-110 group-hover:border-pink-400/40 group-hover:text-pink-200">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-400/25 bg-emerald-500/10 text-emerald-300 transition-transform duration-300 group-hover:scale-110 group-hover:border-green-400/40 group-hover:text-green-200">
                       <Icon className="h-5 w-5" />
                     </span>
                     <span className="font-mono text-[11px] text-slate-500">
@@ -95,7 +95,7 @@ export function StatsStrip() {
                           suffix={stat.suffix}
                         />
                       ) : (
-                        <span className="bg-gradient-to-r from-violet-200 via-white to-pink-200 bg-clip-text text-2xl sm:text-[1.75rem] text-transparent">
+                        <span className="bg-gradient-to-r from-emerald-200 via-white to-green-200 bg-clip-text text-2xl sm:text-[1.75rem] text-transparent">
                           {stat.displayText}
                         </span>
                       )}

@@ -28,21 +28,21 @@ export function SectionHeading({
       className={`mb-14 ${isCentered ? 'mx-auto max-w-2xl text-center' : 'max-w-3xl'}`}
     >
       <div
-        className={`mb-4 inline-flex items-center gap-3 font-mono text-xs tracking-[0.22em] uppercase text-violet-300/80 ${
+        className={`mb-4 inline-flex items-center gap-3 font-mono text-xs tracking-[0.22em] uppercase text-emerald-300/80 ${
           isCentered ? 'justify-center' : ''
         }`}
       >
-        <span className="inline-flex h-6 items-center rounded-full border border-violet-400/25 bg-violet-500/10 px-2.5 text-[11px] text-violet-200">
+        <span className="inline-flex h-6 items-center rounded-full border border-emerald-400/25 bg-emerald-500/10 px-2.5 text-[11px] text-emerald-200">
           {index}
         </span>
-        <span className="h-px w-6 bg-gradient-to-r from-violet-400/60 to-transparent" />
+        <span className="h-px w-6 bg-gradient-to-r from-emerald-400/60 to-transparent" />
         <span>{eyebrow}</span>
       </div>
 
       <h2 className="font-serif text-4xl leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
         {title}{' '}
         {accentWord && (
-          <span className="bg-gradient-to-r from-violet-300 via-fuchsia-200 to-pink-300 bg-clip-text italic text-transparent">
+          <span className="bg-gradient-to-r from-emerald-300 via-lime-200 to-green-300 bg-clip-text italic text-transparent">
             {accentWord}
           </span>
         )}
